@@ -32,9 +32,30 @@ in simulation mode today — no backend required.
 
 ---
 
-## Install & run locally
+## Run with zero setup (standalone HTML)
 
-Requires **Node.js 18+**.
+The fastest way to use the simulator: open the prebuilt single file
+
+```
+a321neo-fuel-simulator.html
+```
+
+**Double-click it** (or drag it into any modern browser). That's it — no npm, no
+build, no server, no internet connection. Everything (React, all logic, styles)
+is inlined into that one file, and it runs directly from the `file://` protocol.
+
+Regenerate it from source any time with:
+
+```bash
+npm install
+npm run build:standalone   # -> a321neo-fuel-simulator.html
+```
+
+---
+
+## Install & run locally (dev mode)
+
+For live editing / hot reload. Requires **Node.js 18+**.
 
 ```bash
 npm install
